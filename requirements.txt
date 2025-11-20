@@ -1,0 +1,24 @@
+# FastAPI et serveur ASGI
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Supabase SDK Python
+supabase
+
+# Validation de données
+pydantic
+pydantic-settings
+email-validator
+
+# Gestion des variables d'environnement
+python-dotenv
+
+# Utilitaires
+httpx
+
+# OpenAI SDK
+openai
+
+# OpenAI Agents SDK - Pour les agents IA avec vector store
+openai-agents

@@ -1,0 +1,7 @@
+nohup: ignoring input
+🚀 Démarrage du backend...
+✅ Lancement du serveur sur http://localhost:8000
+📖 Documentation API : http://localhost:8000/docs
+
+INFO:     Will watch for changes in these directories: ['/mnt/c/Users/HNBV0102/OneDrive/ECOLE/DALADERO/backend']
+ERROR:    [Errno 98] Address already in use
